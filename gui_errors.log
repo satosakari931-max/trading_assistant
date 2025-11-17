@@ -1,0 +1,15 @@
+2025-11-18 07:29:49,429 INFO Showing main window
+2025-11-18 07:33:06,523 INFO MainWindow.closeEvent called
+2025-11-18 07:33:14,924 INFO QApplication aboutToQuit called
+2025-11-18 07:33:15,778 INFO Showing main window
+2025-11-18 07:33:15,789 INFO Starting refresh: scheduling background fetch thread
+2025-11-18 07:33:15,801 INFO Worker: beginning scrape of CoinMarketCap
+2025-11-18 07:33:17,117 INFO Worker: scrape complete, found 50 entries
+2025-11-18 07:33:25,780 INFO MainWindow.closeEvent called
+2025-11-18 07:33:31,630 INFO QApplication aboutToQuit called
+2025-11-18 08:06:58,089 INFO Showing main window
+2025-11-18 08:06:58,105 INFO Starting refresh: scheduling background fetch thread
+2025-11-18 08:06:58,105 INFO Worker: beginning scrape of CoinMarketCap
+2025-11-18 08:06:58,835 INFO Worker: scrape complete, found 50 entries
+2025-11-18 08:10:12,817 INFO MainWindow.closeEvent called
+2025-11-18 08:10:17,751 INFO QApplication aboutToQuit called
